@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Data, weights and generated outputs (never committed)
+dataset/
+data/
+data_multiclass/
+data_xception/
+models/
+results/
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.zip
+*.json
+*.jpg
+*.png
+*.xml
+
+# IDE / OS
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db

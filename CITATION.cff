@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Periapical lesion detection on panoramic radiographs with YOLO26 (code)"
+authors:
+  - family-names: "Karakaş"
+    given-names: "Mehmet Fatih"
+    orcid: "https://orcid.org/0000-0003-0233-6141"
+    affiliation: "Erzincan Binali Yıldırım University"
+  - family-names: "Karakaş"
+    given-names: "Betül"
+    orcid: "https://orcid.org/0000-0001-5524-9864"
+    affiliation: "Erzincan Binali Yıldırım University"
+license: AGPL-3.0
+preferred-citation:
+  type: conference-paper
+  title: "Comparative Analysis of YOLO26-Based Detection Strategies for Periapical Lesion Detection on Panoramic Dental Radiographs: Single-Model, Hybrid, and Ensemble Approaches"
+  authors:
+    - family-names: "Karakaş"
+      given-names: "Mehmet Fatih"
+      orcid: "https://orcid.org/0000-0003-0233-6141"
+    - family-names: "Karakaş"
+      given-names: "Betül"
+      orcid: "https://orcid.org/0000-0001-5524-9864"
+  collection-title: "10th International Artificial Intelligence and Data Processing Symposium (IDAP'26)"
+  conference:
+    name: "IDAP'26"
+    city: "Malatya"
+    country: "TR"
+  publisher:
+    name: "IEEE"
+  year: 2026
+references:
+  - type: conference-paper
+    title: "Comparative Evaluation of Modern YOLO Architectures for Automated Periapical Lesion Detection: Unveiling the Data Augmentation Paradox"
+    authors:
+      - family-names: "Karakaş"
+        given-names: "Mehmet Fatih"
+        orcid: "https://orcid.org/0000-0003-0233-6141"
+      - family-names: "Karakaş"
+        given-names: "Betül"
+        orcid: "https://orcid.org/0000-0001-5524-9864"
+    collection-title: "BILTEK 15th International Congress on Current Developments in Science, Technology and Social Sciences (abstract)"
+    conference:
+      name: "BILTEK 15th International Congress on Current Developments in Science, Technology and Social Sciences"
+      city: "Paris"
+      country: "FR"
+      date-start: 2026-06-19
+      date-end: 2026-06-21
+    year: 2026
